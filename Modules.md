@@ -1,3 +1,5 @@
+![img](http://hugeinc.github.io/styleguide/images/gif5.gif)
+
 ## Как они работают
 
 Функциональность модулей представляет собой комбинацию:
